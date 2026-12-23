@@ -48,7 +48,7 @@ Perform these steps before starting the hands-on workshop:
 <p>&nbsp;</p>
 
 ## Section A: Create an assistant with a dialog skill
-See: [Section A demo video](./videos/sectionA.mp4) (~3 minutes)
+See: [Section A demo video](https://youtu.be/wM24qwHIjOk) (~3 minutes)
 - Create a welcome message to begin the game
 - Create a fallback message for when the chatbot doesn't understand
 
@@ -58,7 +58,7 @@ Full instructions: [README-SectionA](README-SectionA.md)
 
 
 ## Section B: Define entities for colors, ingredients, and flavor names
-See: [Section B demo video](./videos/sectionB.mp4) (~3.5 minutes)
+See: [Section B demo video](https://youtu.be/KdD94eSqdW8) (~3.5 minutes)
 - Recognize when a user mentions a color
 - Recognize when a user mentions an ingredient
 - Recognize when a user mentions a flavor name
@@ -69,7 +69,7 @@ Full instructions: [README-SectionB](README-SectionB.md)
 
 
 ## Section C: Use a webhook to access the ice cream knowledge base
-See: [Section C demo video](./videos/sectionC.mp4) (~7.5 minutes)
+See: [Section C demo video](https://youtu.be/bvsiGjaoajA) (~7.5 minutes)
 - Look up a random flavor to start the game
 - Look up yes-or-no answers
 
@@ -79,7 +79,7 @@ Full instructions: [README-SectionC](README-SectionC.md)
 
 
 ## Section D: Implement game play and deploy
-See: [Section D demo video](./videos/sectionD.mp4) (~6 minutes)
+See: [Section D demo video](https://youtu.be/BSmdzeMFW-0) (~6 minutes)
 - Count the yes-or-no questions
 - Validate the flavor guess and end the game
 - Deploy chatbot to a web page
@@ -90,7 +90,7 @@ Full instructions: [README-SectionD](README-SectionD.md)
 
 
 ## Section E: Bonus fun!
-See: [Section E demo video](./videos/sectionE.mp4) (~7.5 minutes)
+See: [Section E demo video](https://youtu.be/dDza6KXNHHc) (~7.5 minutes)
 - Game play variations with intents
 - Giving users options
 - Implement a Player B chatbot
